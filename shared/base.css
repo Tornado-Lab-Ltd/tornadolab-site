@@ -4,7 +4,8 @@
 @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.woff2") format("woff2"); font-weight: 500 600; font-display: swap; }
 @font-face { font-family: "Nunito"; src: url("fonts/Nunito.woff2") format("woff2"); font-weight: 500 800; font-display: swap; }
 *{box-sizing:border-box; margin:0}
-body{font:500 1.125rem/1.55 Nunito,sans-serif; color:var(--ink); background:var(--bg); overflow-x:hidden}
+body{font:500 1.125rem/1.55 Nunito,sans-serif; color:var(--ink); background:var(--bg); overflow-x:hidden; max-width:1320px; margin:0 auto}
+html{background:#E4E9ED}
 img,svg{display:block}
 a{color:inherit}
 ul{list-style:none; padding:0}
