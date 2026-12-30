@@ -1,17 +1,28 @@
 /* Shared by every page: fonts, reset, header, menu, footer. Pages set --ink and --bg. */
-@font-face { font-family: "Familjen Grotesk"; src: url("fonts/FamiljenGrotesk.woff2") format("woff2"); font-weight: 500 700; font-display: swap; }
-@font-face { font-family: "Bagel Fat One"; src: url("fonts/BagelFatOne.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.woff2") format("woff2"); font-weight: 500 600; font-display: swap; }
-@font-face { font-family: "Nunito"; src: url("fonts/Nunito.woff2") format("woff2"); font-weight: 500 800; font-display: swap; }
+@font-face { font-family: "Familjen Grotesk"; src: url("fonts/FamiljenGrotesk.woff2") format("woff2"); font-weight: 500 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Familjen Grotesk"; src: url("fonts/FamiljenGrotesk-latin-ext.woff2") format("woff2"); font-weight: 500 700; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Bagel Fat One"; src: url("fonts/BagelFatOne.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Bagel Fat One"; src: url("fonts/BagelFatOne-latin-ext.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.woff2") format("woff2"); font-weight: 500 600; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fredoka"; src: url("fonts/Fredoka-latin-ext.woff2") format("woff2"); font-weight: 500 600; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito.woff2") format("woff2"); font-weight: 500 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito-latin-ext.woff2") format("woff2"); font-weight: 500 800; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito-cyrillic.woff2") format("woff2"); font-weight: 500 800; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+/* Letters a font lacks come from the next one: Nunito has Cyrillic, --local has Chinese and Japanese. */
+:root { --local: sans-serif; --grotesk: "Familjen Grotesk", Nunito, var(--local); --bagel: "Bagel Fat One", Nunito, var(--local); --fredoka: Fredoka, Nunito, var(--local); --nunito: Nunito, var(--local); }
+:root:lang(ja) { --local: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+:root:lang(zh-Hans) { --local: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+:root:lang(zh-Hant) { --local: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif; }
+:root:lang(ru) { --grotesk: Nunito, sans-serif; }
 *{box-sizing:border-box; margin:0}
-body{font:500 1.125rem/1.55 Nunito,sans-serif; color:var(--ink); background:var(--bg); overflow-x:hidden; max-width:1320px; margin:0 auto}
+body{font:500 1.125rem/1.55 var(--nunito); color:var(--ink); background:var(--bg); overflow-x:hidden; max-width:1320px; margin:0 auto}
 html{background:#E4E9ED}
 img,svg{display:block}
 a{color:inherit}
 ul{list-style:none; padding:0}
 .w{width:min(1200px,100% - 48px); margin:0 auto}
 header.top{position:relative; z-index:5}
-.top .w{display:flex; align-items:center; justify-content:space-between; height:80px; font:600 1.0625rem "Familjen Grotesk", sans-serif}
+.top .w{display:flex; align-items:center; justify-content:space-between; height:80px; font:600 1.0625rem var(--grotesk)}
 .brand{font-size:1.3125rem; font-weight:700; text-decoration:none; letter-spacing:-.01em}
 .top nav{display:flex; gap:28px; align-items:center}
 .top nav a,.top summary{text-decoration:none; cursor:pointer; list-style:none}
@@ -21,7 +32,7 @@ summary::after{content:""; display:inline-block; width:7px; height:7px; border:s
 .menu a{display:flex; gap:12px; align-items:center; padding:10px; border-radius:10px}
 .menu i{width:44px; height:44px; border-radius:11px; display:grid; place-items:center; overflow:hidden; flex:none}
 .menu i img{width:36px}
-footer .w{display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; padding:32px 0; font:600 1rem "Familjen Grotesk", sans-serif}
+footer .w{display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; padding:32px 0; font:600 1rem var(--grotesk)}
 footer nav{display:flex; gap:28px}
 footer a{text-decoration:none}
 .soon{display:inline-block; font-weight:800}
@@ -37,6 +48,24 @@ footer a{text-decoration:none}
 summary::-webkit-details-marker { display: none; }
 a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
 .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-@media (max-width: 700px) { .menu { max-width: calc(100vw - 40px); right: -70px; } }
+@media (max-width: 700px) { .menu { max-width: calc(100vw - 40px); } }
 @media (max-width: 350px) { .top nav { gap: 12px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.langs svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.langs summary { display: flex; align-items: center; gap: 8px; }
+.langs summary::after { margin-left: 2px; }
+.langs .menu { width: 190px; max-height: calc(100vh - 96px); overflow-y: auto; }
+.note { display: block; font-size: 1rem; font-weight: 600; margin-top: 4px; }
+@media (max-width: 700px) {
+  .top .help { display: none; }
+  .top nav > details:first-child .menu { right: -42px; }
+  .langs .menu { right: 0; }
+  .langs summary::after { display: none; }
+  .langs .name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+/* Bagel Fat One and Fredoka lack Polish letters, so Polish headings use Nunito. App names keep their font. */
+:root:lang(pl) :is(h2, h3, .pop q, .res b) { --bagel: Nunito, sans-serif; --fredoka: Nunito, sans-serif; }
+/* Chinese, Japanese, Cyrillic and Polish headings use the fallback fonts: bolder, with normal spacing. */
+:root:is(:lang(zh), :lang(ja), :lang(ru)) { font-synthesis: none; }
+:root:is(:lang(zh), :lang(ja), :lang(ru), :lang(pl)) :is(h2, h3, .pop q, .res b) { font-weight: 800; letter-spacing: 0; line-height: 1.25; }
+:is(:lang(zh), :lang(ja)) :is(h1, h2, h3, .res b) { word-break: auto-phrase; text-wrap: balance; }

@@ -5,12 +5,12 @@
 .room{background:#FFFBF3; text-align:center}
 .room.on{background:#DDEFFA}
 .room img{width:84%; height:auto; margin:6px auto 0}
-.room b{display:block; background:#D7E5B5; border-top:3px solid #A3C46C; border-bottom:3px solid #A3C46C; font:700 0.8125rem/1.875rem Nunito, sans-serif; color:#1C3324}
+.room b{display:block; background:#D7E5B5; border-top:3px solid #A3C46C; border-bottom:3px solid #A3C46C; font:700 0.8125rem/1.875rem var(--nunito); color:#1C3324}
 .room.on b{background:#5FD0B5}
 .room:nth-last-child(-n+4) b{border-bottom:0}
-h1{font:600 clamp(3.125rem,7vw,6.25rem)/.98 Fredoka, sans-serif; letter-spacing:-.02em}
-h2{font:600 clamp(2rem,3.8vw,3.125rem)/1.1 Fredoka, sans-serif; letter-spacing:-.01em}
-h3{font:600 1.625rem/1.2 Fredoka, sans-serif}
+h1{font:600 clamp(3.125rem,7vw,6.25rem)/.98 var(--fredoka); letter-spacing:-.02em}
+h2{font:600 clamp(2rem,3.8vw,3.125rem)/1.1 var(--fredoka); letter-spacing:-.01em}
+h3{font:600 1.625rem/1.2 var(--fredoka)}
 .hero{position:relative; background:linear-gradient(#9CCDF0,#DCEFF7 75%); margin-top:-80px; padding-top:112px; overflow:hidden}
 .hero .w{display:grid; grid-template-columns:6fr 6fr; gap:64px; position:relative; z-index:2}
 .hero .txt{padding-top:96px}
@@ -29,7 +29,7 @@ h3{font:600 1.625rem/1.2 Fredoka, sans-serif}
 .wave{width:100%; max-width:330px; fill:#1C3324}
 .res{background:#DDEFFA; border-radius:16px; overflow:hidden; width:250px; text-align:center}
 .res img{width:50%; height:auto; margin:8px auto 0}
-.res b{display:block; background:#5FD0B5; padding:9px; font:600 1.1875rem Fredoka, sans-serif}
+.res b{display:block; background:#5FD0B5; padding:9px; font:600 1.1875rem var(--fredoka)}
 .hon{background:#FFFBF3; padding:96px 0}
 .hon .w{display:grid; grid-template-columns:7fr 4fr; gap:72px; align-items:end}
 .hon p{font-size:1.3125rem; max-width:30em; margin-top:18px}
@@ -56,3 +56,4 @@ footer{background:#2F5D3A; color:#fff}
   .hon p{font-size:1.125rem}
   .hon img{width:180px; margin-bottom:-60px}
 }
+:lang(de) h2 { word-spacing: .1em; }

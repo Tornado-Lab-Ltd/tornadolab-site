@@ -1,6 +1,6 @@
 :root{--ink:#3B1F3F; --bg:#BDE3C4}
-h1{font:400 clamp(3.75rem,10vw,9.25rem)/.95 "Bagel Fat One", sans-serif}
-h2{font:400 clamp(2.125rem,4.2vw,3.5rem)/1.05 "Bagel Fat One", sans-serif}
+h1{font:400 clamp(3.75rem,10vw,9.25rem)/.95 var(--bagel)}
+h2{font:400 clamp(2.125rem,4.2vw,3.5rem)/1.05 var(--bagel)}
 .intro{display:grid; grid-template-columns:auto 1fr; gap:56px; align-items:end; padding:28px 0 44px}
 .intro p{font-size:1.375rem; line-height:1.4; max-width:21em; padding-bottom:10px}
 .intro{position:relative; z-index:2}
@@ -11,17 +11,17 @@ h2{font:400 clamp(2.125rem,4.2vw,3.5rem)/1.05 "Bagel Fat One", sans-serif}
 .pair img{width:min(380px,84%); height:auto; margin:0 auto -14px; position:relative; z-index:1}
 .pair .d img{margin-right:12%}
 .pair .m img{margin-left:12%}
-.pair b{display:block; height:132px; padding-top:32px; color:#fff; font:800 1.75rem/1.2 Nunito, sans-serif; border-bottom:14px solid}
+.pair b{display:block; height:132px; padding-top:32px; color:#fff; font:800 1.75rem/1.2 var(--nunito); border-bottom:14px solid}
 .pair .d b{background:#0B6E75; border-color:#07474C; text-align:right; padding-right:calc(12% + 118px)}
 .pair .m b{background:#C22D5C; border-color:#861A3D; padding-left:calc(12% + 140px)}
 .heart{position:absolute; left:50%; top:6%; width:72px; margin-left:-36px; z-index:2}
-.lit{display:flex; justify-content:space-between; align-items:baseline; padding:64px 0 28px}
+.lit{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; padding:64px 0 28px}
 .lit span{font-weight:800; font-size:1.25rem}
 .babies{background:linear-gradient(transparent 0 calc(100% - 172px),#F6D292 0 calc(100% - 14px),#DBA95A 0)}
 .babies .w{display:grid; grid-template-columns:repeat(4,1fr)}
 .babies img{width:66%; height:auto; margin:0 auto -9px; position:relative}
 .babies p{height:172px; padding-top:18px; text-align:center}
-.babies strong{display:block; font:400 2.875rem/1.1 "Bagel Fat One", sans-serif}
+.babies strong{display:block; font:400 2.875rem/1.1 var(--bagel)}
 .babies b{display:block; font-weight:800; font-size:1.25rem}
 .babies span{font-weight:700; font-size:1rem}
 .babies i{display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:8px}
@@ -33,7 +33,7 @@ h2{font:400 clamp(2.125rem,4.2vw,3.5rem)/1.05 "Bagel Fat One", sans-serif}
 .r+.r{border-top:2px solid #3B1F3F14}
 .r>b{font-weight:800}
 .r ul{display:flex; gap:6px; flex-wrap:wrap}
-.r li{width:78px; text-align:center; font:700 0.8125rem/1.15 Nunito, sans-serif; padding:10px 4px; border-radius:20px}
+.r li{width:78px; text-align:center; font:700 0.8125rem/1.15 var(--nunito); padding:10px 4px; border-radius:20px}
 .r li i{display:block; width:30px; height:30px; border-radius:50%; margin:0 auto 7px}
 .r .s{background:#0B6E75; color:#fff}
 .r .s i{border-color:#fff!important}
@@ -43,7 +43,7 @@ h2{font:400 clamp(2.125rem,4.2vw,3.5rem)/1.05 "Bagel Fat One", sans-serif}
 .meet p{margin-top:18px; max-width:26em}
 .pop{position:relative; padding-top:120px}
 .pop img{width:330px; height:auto; margin:0 auto -8px}
-.pop q{quotes:none; position:absolute; top:44px; left:50%; transform:translateX(-50%); white-space:nowrap; background:#FFD25E; color:#3B1F3F; font:400 1.75rem/1 "Bagel Fat One", sans-serif; padding:18px 26px; border-radius:28px}
+.pop q{quotes:none; position:absolute; top:44px; left:50%; transform:translateX(-50%); white-space:nowrap; background:#FFD25E; color:#3B1F3F; font:400 1.75rem/1 var(--bagel); padding:18px 26px; border-radius:28px}
 .pop q::after{content:""; position:absolute; left:50%; bottom:-14px; margin-left:-12px; border:solid transparent; border-width:15px 12px 0; border-top-color:#FFD25E}
 .warn{background:#F8D6E1; padding:88px 0}
 .warn .w{display:grid; grid-template-columns:5fr 7fr; gap:72px}
@@ -80,3 +80,7 @@ footer{background:#BDE3C4}
   .warn{padding:60px 0}
   .warn p{font-size:1.125rem}
 }
+/* Long Japanese colour names break only at the marked places. */
+:lang(ja) .r :is(li, b) { word-break: keep-all; }
+:lang(ja) .r li { font-size: 0.6875rem; padding-inline: 2px; }
+@media (max-width: 700px) { :lang(ja) .r li { width: 66px; font-size: 0.65625rem; padding-inline: 1px; } :lang(zh) .r li { font-size: 0.6875rem; } }
