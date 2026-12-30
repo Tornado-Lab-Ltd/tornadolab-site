@@ -1,0 +1,60 @@
+:root{--ink:#1C3324; --bg:#9CCDF0}
+.house{position:relative}
+.roof{width:110%; margin:0 -5% -2px}
+.rooms{display:grid; grid-template-columns:repeat(4,1fr); background:#A3C46C; gap:0 3px; border:solid #2F5D3A; border-width:0 5px 5px; border-radius:0 0 8px 8px; overflow:hidden}
+.room{background:#FFFBF3; text-align:center}
+.room.on{background:#DDEFFA}
+.room img{width:84%; height:auto; margin:6px auto 0}
+.room b{display:block; background:#D7E5B5; border-top:3px solid #A3C46C; border-bottom:3px solid #A3C46C; font:700 0.8125rem/1.875rem Nunito; color:#1C3324}
+.room s{display:inline-block; border:solid transparent; border-width:5px 0 5px 8px; border-left-color:#1C3324; margin-right:6px}
+.room.on b{background:#5FD0B5}
+.room:nth-last-child(-n+4) b{border-bottom:0}
+h1{font:600 clamp(3.125rem,7vw,6.25rem)/.98 Fredoka; letter-spacing:-.02em}
+h2{font:600 clamp(2rem,3.8vw,3.125rem)/1.1 Fredoka; letter-spacing:-.01em}
+h3{font:600 1.625rem/1.2 Fredoka}
+.hero{position:relative; background:linear-gradient(#9CCDF0,#DCEFF7 75%); margin-top:-80px; padding-top:112px; overflow:hidden}
+.hero .w{display:grid; grid-template-columns:6fr 6fr; gap:64px; position:relative; z-index:2}
+.hero .txt{padding-top:96px}
+.hero .txt p{font-size:1.4375rem; line-height:1.42; margin:24px 0 18px; max-width:19em}
+.hero .house{width:92%; margin:0 0 56px auto}
+.land{position:absolute; left:0; bottom:0; width:100%; height:420px}
+.front{position:absolute; left:0; bottom:-1px; width:100%; height:90px; z-index:3}
+.cl{position:absolute; fill:#fff; opacity:.9}
+.say{position:relative; display:inline-block; background:#fff; border-radius:16px; padding:14px 20px; font-weight:700; margin-top:26px}
+.how{background:#7FB069; padding:72px 0 104px}
+.steps{display:grid; grid-template-columns:1fr 1.25fr 1fr; gap:48px; margin-top:52px; align-items:end}
+.pic{height:230px; display:flex; align-items:center; margin-bottom:20px}
+.steps p{max-width:19em; margin-top:6px}
+.mic{width:150px; height:150px; border-radius:50%; background:#5FD0B5; display:grid; place-items:center; box-shadow:0 0 0 16px #ffffff55}
+.mic svg{width:62px}
+.wave{width:100%; max-width:330px; fill:#1C3324}
+.res{background:#DDEFFA; border-radius:16px; overflow:hidden; width:250px; text-align:center}
+.res img{width:50%; height:auto; margin:8px auto 0}
+.res b{display:block; background:#5FD0B5; padding:9px; font:600 1.1875rem Fredoka}
+.hon{background:#FFFBF3; padding:96px 0}
+.hon .w{display:grid; grid-template-columns:7fr 4fr; gap:72px; align-items:end}
+.hon p{font-size:1.3125rem; max-width:30em; margin-top:18px}
+.hon img{width:230px; height:auto; margin:0 auto -96px}
+footer{background:#2F5D3A; color:#fff}
+@media(max-width:1000px){
+  .steps{align-items:start; gap:32px}
+}
+@media(max-width:700px){
+  .hero{margin-top:-64px; padding-top:84px}
+  .hero .w,.hon .w,.steps{grid-template-columns:1fr; gap:28px}
+  .cl{display:none}
+  .pic .mic{margin:0 0 0 16px}
+  .hero .txt{padding-top:12px}
+  .hero .txt p{font-size:1.1875rem; margin:16px 0 12px}
+  .say{margin-top:16px}
+  .hero .house{width:92%; margin:0 auto 44px}
+  .room b{font-size:0.6875rem; line-height:26px}
+  .room s{margin-right:4px}
+  .front{height:50px}
+  .how{padding:48px 0 64px}
+  .steps{margin-top:28px; gap:36px}
+  .pic{height:auto; padding:16px 0}
+  .hon{padding:60px 0}
+  .hon p{font-size:1.125rem}
+  .hon img{width:180px; margin-bottom:-60px}
+}
