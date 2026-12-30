@@ -1,11 +1,11 @@
 :root{--ink:#17202A; --bg:#F1F4F6}
-body{font-family:"Familjen Grotesk"}
+body{font-family:"Familjen Grotesk", sans-serif}
 .hero .w{position:relative; height:600px; display:flex; flex-direction:column; justify-content:center; padding-bottom:40px}
-h1{font:700 clamp(4rem,9.6vw,8.5rem)/.88 "Familjen Grotesk"; letter-spacing:-.05em}
-.hero p{font:500 1.625rem/1.3 "Familjen Grotesk"; margin-top:30px}
+h1{font:700 clamp(4rem,9.6vw,8.5rem)/.88 "Familjen Grotesk", sans-serif; letter-spacing:-.05em}
+.hero p{font:500 1.625rem/1.3 "Familjen Grotesk", sans-serif; margin-top:30px}
 .tor{position:absolute; right:0; top:4px; width:600px; overflow:visible}
 .apps{border-top:2px solid #17202A1f; padding:52px 0 72px}
-.apps h2{font:600 1.5rem/1 "Familjen Grotesk"; margin-bottom:30px}
+.apps h2{font:600 1.5rem/1 "Familjen Grotesk", sans-serif; margin-bottom:30px}
 .list{display:grid; grid-template-columns:1fr 1fr; gap:56px}
 .list a{display:flex; gap:22px; align-items:center; text-decoration:none; font-size:1.0625rem; line-height:1.4}
 .list i{flex:none; width:104px; height:104px; border-radius:24px; overflow:hidden; display:grid; place-items:center}

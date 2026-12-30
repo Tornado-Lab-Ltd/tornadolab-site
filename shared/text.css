@@ -1,13 +1,13 @@
 /* Plain text pages: support, privacy and page not found. */
 :root { --ink: #17202A; --bg: #F1F4F6; }
-body { font-family: "Familjen Grotesk"; min-height: 100vh; display: flex; flex-direction: column; }
+body { font-family: "Familjen Grotesk", sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; padding: 56px 0 96px; }
-h1 { font: 700 clamp(3rem, 7vw, 5.5rem)/.95 "Familjen Grotesk"; letter-spacing: -.045em; }
+h1 { font: 700 clamp(3rem, 7vw, 5.5rem)/.95 "Familjen Grotesk", sans-serif; letter-spacing: -.045em; }
 .lead { font-size: 1.5rem; line-height: 1.35; max-width: 28em; margin-top: 24px; }
 .lead a { font-weight: 700; }
 .part { display: grid; grid-template-columns: 4fr 8fr; gap: 24px 56px; border-top: 2px solid #17202A1f; padding-top: 40px; margin-top: 56px; scroll-margin-top: 24px; }
-h2 { font: 700 1.75rem/1.15 "Familjen Grotesk"; letter-spacing: -.02em; }
-h3 { font: 700 1.1875rem/1.35 "Familjen Grotesk"; }
+h2 { font: 700 1.75rem/1.15 "Familjen Grotesk", sans-serif; letter-spacing: -.02em; }
+h3 { font: 700 1.1875rem/1.35 "Familjen Grotesk", sans-serif; }
 .part div { max-width: 40em; }
 .part p { margin: 6px 0 28px; }
 .part p:last-child { margin-bottom: 0; }

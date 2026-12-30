@@ -10,7 +10,7 @@ a{color:inherit}
 ul{list-style:none; padding:0}
 .w{width:min(1200px,100% - 48px); margin:0 auto}
 header.top{position:relative; z-index:5}
-.top .w{display:flex; align-items:center; justify-content:space-between; height:80px; font:600 1.0625rem "Familjen Grotesk"}
+.top .w{display:flex; align-items:center; justify-content:space-between; height:80px; font:600 1.0625rem "Familjen Grotesk", sans-serif}
 .brand{font-size:1.3125rem; font-weight:700; text-decoration:none; letter-spacing:-.01em}
 .top nav{display:flex; gap:28px; align-items:center}
 .top nav a,.top summary{text-decoration:none; cursor:pointer; list-style:none}
@@ -20,7 +20,7 @@ summary::after{content:""; display:inline-block; width:7px; height:7px; border:s
 .menu a{display:flex; gap:12px; align-items:center; padding:10px; border-radius:10px}
 .menu i{width:44px; height:44px; border-radius:11px; display:grid; place-items:center; overflow:hidden; flex:none}
 .menu i img{width:36px}
-footer .w{display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; padding:32px 0; font:600 1rem "Familjen Grotesk"}
+footer .w{display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; padding:32px 0; font:600 1rem "Familjen Grotesk", sans-serif}
 footer nav{display:flex; gap:28px}
 footer a{text-decoration:none}
 .soon{display:inline-block; font-weight:800}
