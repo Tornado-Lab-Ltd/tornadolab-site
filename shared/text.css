@@ -14,7 +14,7 @@ h3 { font: 700 1.1875rem/1.35 var(--grotesk); }
 .date { color: #50606D; margin-top: 16px; }
 footer { background: #17202A; color: #fff; }
 @media (max-width: 700px) { main { padding: 28px 0 64px; } .lead { font-size: 1.25rem; } .part { grid-template-columns: 1fr; margin-top: 40px; padding-top: 28px; } }
-:is(:lang(fr), :lang(ja), :lang(zh), :lang(ru)) h1 { font-weight: 800; letter-spacing: -.01em; line-height: 1.1; }
+:is(:lang(fr), :lang(ja), :lang(ko), :lang(zh), :lang(ru)) h1 { font-weight: 800; letter-spacing: -.01em; line-height: 1.1; }
 :lang(fr) h1 { font-weight: 700; font-size: clamp(2rem, 9.5vw, 5.5rem); letter-spacing: -.045em; }
-:is(:lang(ja), :lang(zh)) h1 { font-size: clamp(2.25rem, 6vw, 4.5rem); }
+:is(:lang(ja), :lang(ko), :lang(zh)) h1 { font-size: clamp(2.25rem, 6vw, 4.5rem); }
 :lang(ru) h1 { font-size: clamp(1.5rem, 7.4vw, 4.75rem); }

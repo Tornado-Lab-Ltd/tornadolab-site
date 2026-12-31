@@ -57,3 +57,6 @@ footer{background:#2F5D3A; color:#fff}
   .hon img{width:180px; margin-bottom:-60px}
 }
 :lang(de) h2 { word-spacing: .1em; }
+/* The Japanese name is one seven-letter phrase: keep it inside the text column. */
+:lang(ja) .hero h1{font-size:clamp(2.5rem,5.8vw,5rem)}
+@media(max-width:700px){ :lang(ja) .hero h1{font-size:clamp(2.25rem,11vw,3.5rem)} }
