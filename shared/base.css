@@ -56,7 +56,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outlin
 .langs summary { display: flex; align-items: center; gap: 8px; }
 .langs summary::after { margin-left: 2px; }
 .langs .menu { width: 190px; max-height: calc(100vh - 96px); overflow-y: auto; }
-.note { display: block; font-size: 1rem; font-weight: 600; margin-top: 4px; }
 @media (max-width: 700px) {
   .top .help { display: none; }
   .top nav > details:first-child .menu { right: -42px; }
